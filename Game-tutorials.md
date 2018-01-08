@@ -1,5 +1,3 @@
 - pong DQN http://www.danielslater.net/2016/03/deep-q-learning-pong-with-tensorflow.html
 - snake (3 types of AI) in Py3/pygame https://github.com/memoiry/Snaky) github.com/memoiry/Snaky
 - pygame RL env https://github.com/ntasfi/PyGame-Learning-Environment
-- planet hopper captain class (pygame challenge entry) https://github.com/xinmingzhang/captain_py/
-  - via https://www.reddit.com/r/pygame/comments/4qcgmd/challenge_planet_hopper/
